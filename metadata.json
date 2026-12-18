@@ -1,0 +1,10 @@
+{
+  "name": "Smart Hostel - KAHE University",
+  "description": "Smart Hostel - KAHE University Hostel Management System for Karpagam Academy of Higher Education.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
